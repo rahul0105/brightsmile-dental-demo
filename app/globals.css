@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Design tokens: Tailwind v4 turns these into classes like
+   bg-cream, text-ink, font-display. Change a colour here and it
+   changes everywhere. */
+@theme {
+  --color-ink: #12312f;
+  --color-teal: #1f6f66;
+  --color-teal-dark: #17544e;
+  --color-mint: #d8efe8;
+  --color-cream: #faf6ef;
+  --color-sand: #efe6d8;
+  --color-coral: #e46f55;
+  --color-coral-dark: #c95a42;
+
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Sticky navbar should not cover section headings after a jump link */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-coral);
+  outline-offset: 2px;
+}
