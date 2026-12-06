@@ -1,5 +1,7 @@
 # BrightSmile Dental Studio — Demo Website
 
+**🔗 Live demo:** https://brightsmile-dental-demo-three.vercel.app
+
 A one-page website for a dental clinic, built with **Next.js 16 (App Router)** and **Tailwind CSS v4**.
 BrightSmile is a fictional clinic. This is a demo/template by Rahul Chourasia.
 
