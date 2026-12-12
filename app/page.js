@@ -27,7 +27,7 @@ export default function Home() {
         )}
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 items-center rounded-full bg-coral px-3 py-1.5 text-sm text-white transition hover:bg-coral-dark md:hidden"
+        className="absolute z-10 fixed bottom-6 right-6 items-center rounded-full bg-coral px-3 py-1.5 text-sm text-white transition hover:bg-coral-dark md:hidden"
       >
         <Icon name="whatsapp" className="h-6 w-6" />
       </a>
