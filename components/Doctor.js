@@ -22,14 +22,14 @@ export default function Doctor() {
           <h2 className="mt-3 font-display text-4xl font-semibold tracking-tight md:text-5xl">
             {doctor.name}
           </h2>
-          <p className="mt-2 text-cream/70">{doctor.role}</p> */}
+         > */}
 
           <SectionHeading
             eyebrow="Meet your doctor"
             title={doctor.name}
-            subtitle={doctor.role}
             light={true}
           />
+          <p className="mt-2 text-cream/70">{doctor.role}</p>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-cream/85">
             {doctor.bio}
           </p>
