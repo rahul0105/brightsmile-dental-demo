@@ -1,5 +1,6 @@
 import Icon from "./Icons";
 import { site } from "@/lib/site";
+import SectionHeading from "./SectionHeading";
 
 export default function Doctor() {
   const { doctor } = site;
@@ -17,12 +18,21 @@ export default function Doctor() {
         </div>
 
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-mint">Meet your doctor</p>
+          {/* <p className="text-sm font-semibold uppercase tracking-[0.2em] text-mint">Meet your doctor</p>
           <h2 className="mt-3 font-display text-4xl font-semibold tracking-tight md:text-5xl">
             {doctor.name}
           </h2>
-          <p className="mt-2 text-cream/70">{doctor.role}</p>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-cream/85">{doctor.bio}</p>
+          <p className="mt-2 text-cream/70">{doctor.role}</p> */}
+
+          <SectionHeading
+            eyebrow="Meet your doctor"
+            title={doctor.name}
+            subtitle={doctor.role}
+            light={true}
+          />
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-cream/85">
+            {doctor.bio}
+          </p>
 
           <ul className="mt-8 space-y-3">
             {doctor.points.map((point) => (
