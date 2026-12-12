@@ -36,17 +36,27 @@ app/
   page.js        the "/" route, puts the sections together
   globals.css    Tailwind + colour and font tokens
 components/      one file per section
+AppointmentForm.js : use for appointform by controlling input and validating form data  using function validate
+contact.js: it a simple component for 3 diffrent ui detail like clinic timing, address with map and contact number
+Doctor.js :  simple component with doctor details
+Faq.js:  Accordion component with single mode where state is created to put the index of faq
+Footer.js: simple footer with website name and build by
+Hero.js: Component where first user land and got the detail of whatsapp and call clinic,date& time
+Icons.js: stores different icons as svg and export them for use
+Navbar.js: component where navigation depend for mobile and laptop
+Services: it a simple compoenent where dortor services are listed.
+Testimonial.js: its a simple compoenent where patient opion are there
 lib/site.js      all business data (edit this per client)
 ```
 
 ## Server vs Client Components
 
-| Component | Type | Why |
-| --- | --- | --- |
-| Hero, Services, Doctor, Testimonials, Contact, Footer | Server | Only display data, no clicks or state |
-| Navbar | Client | `useState` to open/close the mobile menu |
-| Faq | Client | `useState` for which question is open |
-| AppointmentForm | Client | Controlled inputs, validation, `useEffect` |
+| Component                                             | Type   | Why                                        |
+| ----------------------------------------------------- | ------ | ------------------------------------------ |
+| Hero, Services, Doctor, Testimonials, Contact, Footer | Server | Only display data, no clicks or state      |
+| Navbar                                                | Client | `useState` to open/close the mobile menu   |
+| Faq                                                   | Client | `useState` for which question is open      |
+| AppointmentForm                                       | Client | Controlled inputs, validation, `useEffect` |
 
 ## Your tasks — so this becomes YOUR project
 

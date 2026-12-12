@@ -25,7 +25,10 @@ export default function Navbar() {
         <ul className="hidden items-center gap-8 text-sm font-medium md:flex">
           {site.nav.map((item) => (
             <li key={item.href}>
-              <a href={item.href} className="text-ink/75 transition hover:text-ink">
+              <a
+                href={item.href}
+                className="text-ink/75 transition hover:text-ink"
+              >
                 {item.label}
               </a>
             </li>
@@ -33,7 +36,9 @@ export default function Navbar() {
         </ul>
 
         <a
-          href={whatsappLink(`Hi ${site.shortName}, I'd like to book an appointment.`)}
+          href={whatsappLink(
+            `Hi ${site.shortName}, I'd like to book an appointment.`,
+          )}
           target="_blank"
           rel="noopener noreferrer"
           className="hidden items-center gap-2 rounded-full bg-coral px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-coral-dark md:inline-flex"
@@ -41,7 +46,6 @@ export default function Navbar() {
           <Icon name="whatsapp" className="h-4 w-4" />
           Book on WhatsApp
         </a>
-
         {/* Mobile menu button */}
         <button
           type="button"
