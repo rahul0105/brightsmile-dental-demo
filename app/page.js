@@ -19,18 +19,6 @@ export default function Home() {
         Demo website — {site.name} is a fictional clinic. Built by{" "}
         {site.builtBy.name}.
       </div>
-      {/* Mobile whatsapp icon on right down sticky */}
-
-      <a
-        href={whatsappLink(
-          `Hi ${site.shortName}, I'd like to book an appointment.`,
-        )}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="absolute z-10 fixed bottom-6 right-6 items-center rounded-full bg-coral px-3 py-1.5 text-sm text-white transition hover:bg-coral-dark md:hidden"
-      >
-        <Icon name="whatsapp" className="h-6 w-6" />
-      </a>
       <Navbar />
       <main>
         <Hero />
@@ -42,6 +30,19 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      {/* Mobile whatsapp icon on right down sticky */}
+
+      <a
+        href={whatsappLink(
+          `Hi ${site.shortName}, I'd like to book an appointment.`,
+        )}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Book an appointment on WhatsApp"
+        className="absolute z-10 fixed bottom-6 right-6 items-center rounded-full bg-coral px-3 py-1.5 text-sm text-white transition hover:bg-coral-dark md:hidden"
+      >
+        <Icon name="whatsapp" className="h-6 w-6" />
+      </a>
     </>
   );
 }
